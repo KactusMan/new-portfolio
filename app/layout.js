@@ -1,4 +1,5 @@
 import { Bebas_Neue, Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import DaisyCat from "@/components/DaisyCat";
 import "./globals.css";
 
@@ -202,6 +203,7 @@ gtag('config', 'G-M8D0THYY51');`,
           {children}
         </SmoothScroll>
         <DaisyCat />
+        <SpeedInsights />
       </body>
     </html>
   );
