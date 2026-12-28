@@ -32,8 +32,8 @@ Rayan Idrees is a Senior CMS Architect and Frontend Specialist with over 4 years
 - Spazietto: https://spazietto.com
 - Digi Consulting Group: https://digiconsultinggroup.com
 - Pulse Drink: https://pulsedrink.com
-- Explain My Screen (built by a colleague, deployed by Rayan): https://explain-my-screen-ten.vercel.app
-- Pip & Puzzle (concept, built by a colleague, deployed by Rayan): https://pip-puzzle-delta.vercel.app
+- Explain My Screen: https://explain-my-screen-ten.vercel.app
+- Pip & Puzzle (concept store): https://pip-puzzle-delta.vercel.app
 
 ## Contact Information
 - Email: Rayanidrees4@gmail.com

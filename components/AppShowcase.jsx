@@ -13,7 +13,7 @@ const APPS = [
     url: "https://explain-my-screen-ten.vercel.app",
     img: "/projects/explain-my-screen.jpg",
     year: "2026",
-    scope: "Built by a colleague, deployed by me",
+    scope: "Full-stack Next.js app",
     colors: {
       bg: "#2a0d06",
       accent: "#ff3d1f",
@@ -32,7 +32,7 @@ const APPS = [
     url: "https://pip-puzzle-delta.vercel.app",
     img: "/projects/pip-puzzle.jpg",
     year: "2026",
-    scope: "Built by a colleague, deployed by me",
+    scope: "Concept storefront",
     colors: {
       bg: "#1f1a4f",
       accent: "#ff6b5b",
