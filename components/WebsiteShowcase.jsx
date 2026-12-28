@@ -139,7 +139,7 @@ function BrowserChrome({ url, colors, hovered }) {
   );
 }
 
-function SiteCard({ site, index }) {
+export function SiteCard({ site, index }) {
   const [hovered, setHovered] = useState(false);
 
   return (

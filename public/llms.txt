@@ -16,6 +16,8 @@
 2. Spazietto (spazietto.com): Luxury Italian-inspired cabinetry brand. Custom PHP plugins, ACF integration, bespoke layout system.
 3. Digi Consulting Group (digiconsultinggroup.com): Digital transformation firm. Built with Next.js App Router, Three.js 3D canvas, and Tailwind.
 4. Pulse Drink (pulsedrink.com): High-energy beverage brand showcase built on Framer with custom motion physics.
+5. Explain My Screen (explain-my-screen-ten.vercel.app): Website audit app. Next.js, TypeScript, Playwright, axe-core. Built by a colleague, deployed by Rayan.
+6. Pip & Puzzle (pip-puzzle-delta.vercel.app): Concept store for personalised puzzles in vanilla JavaScript. Built by a colleague, deployed by Rayan.
 
 ## Core Capabilities
 - CMS Platform Customization: WordPress, Shopify, Webflow, Framer, Wix, Squarespace

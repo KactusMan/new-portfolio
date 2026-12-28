@@ -1,6 +1,7 @@
 import Link from "next/link";
 import WebsiteShowcase from "@/components/WebsiteShowcase";
 import ProjectShowcase from "@/components/ProjectShowcase";
+import AppShowcase from "@/components/AppShowcase";
 import Navbar from "@/components/Navbar";
 import { FolderGit2, ArrowUpRight } from "lucide-react";
 
@@ -64,6 +65,7 @@ export default function ProjectsPage() {
 
       {/* Live Client Sites Showcase */}
       <WebsiteShowcase />
+      <AppShowcase />
 
       {/* Bespoke CMS Engineering Deep Dive */}
       <ProjectShowcase />
