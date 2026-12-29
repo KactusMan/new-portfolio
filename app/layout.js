@@ -26,7 +26,7 @@ const jsonLd = {
       "@id": "https://rayan-idrees.vercel.app/#person",
       "name": "Rayan Idrees",
       "alternateName": "kactusman",
-      "jobTitle": "Senior CMS Architect & Frontend Specialist",
+      "jobTitle": "Senior Full-Stack Developer",
       "url": "https://rayan-idrees.vercel.app",
       "email": "Rayanidrees4@gmail.com",
       "sameAs": [
@@ -38,6 +38,9 @@ const jsonLd = {
         "Headless Commerce",
         "React",
         "Next.js",
+        "TypeScript",
+        "Rust",
+        "Tauri Desktop Apps",
         "PHP",
         "Liquid",
         "GSAP Animations",
@@ -49,7 +52,7 @@ const jsonLd = {
       "@id": "https://rayan-idrees.vercel.app/#website",
       "url": "https://rayan-idrees.vercel.app",
       "name": "Rayan Idrees | Portfolio",
-      "description": "Portfolio of Rayan Idrees — Senior CMS Architect & Full-Stack Frontend Specialist.",
+      "description": "Portfolio of Rayan Idrees — Senior Full-Stack Developer.",
       "publisher": {
         "@id": "https://rayan-idrees.vercel.app/#person"
       }
@@ -60,16 +63,16 @@ const jsonLd = {
 export const metadata = {
   metadataBase: new URL("https://rayan-idrees.vercel.app"),
   title: {
-    default: "Rayan Idrees | Senior CMS Architect & Frontend Specialist",
+    default: "Rayan Idrees | Senior Full-Stack Developer",
     template: "%s | Rayan Idrees",
   },
   description:
-    "Rayan Idrees (kactusman) is a Senior CMS Architect building custom WordPress, Shopify, and Next.js platforms with purposeful GSAP motion.",
+    "Rayan Idrees (kactusman) is a Senior Full-Stack Developer building web apps, Windows software, online stores and WordPress sites from design to launch.",
   keywords: [
     "Rayan Idrees",
     "kactusman",
-    "Senior CMS Developer",
-    "Frontend Specialist",
+    "Full-Stack Developer",
+    "Rust Tauri Developer",
     "WordPress Developer",
     "Shopify Liquid Developer",
     "Next.js Developer",
@@ -92,29 +95,29 @@ export const metadata = {
     google: "PpjZqvWVsLkmOpkh_S7Y2A75EMpjXIfnb8yCc813M-8",
   },
   openGraph: {
-    title: "Rayan Idrees | Senior CMS Architect & Frontend Specialist",
+    title: "Rayan Idrees | Senior Full-Stack Developer",
     description:
-      "Bespoke CMS builds, headless Shopify storefronts, custom WordPress engines, and Next.js web applications with motion physics.",
+      "Web apps, Windows software, Shopify stores and custom WordPress sites, designed and built end to end.",
     url: "https://rayan-idrees.vercel.app",
     siteName: "Rayan Idrees Portfolio",
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "/rayan-idrees-social-card-v2.png",
+        url: "/rayan-idrees-social-card-v3.png",
         width: 1200,
         height: 630,
-        alt: "Rayan Idrees — Senior CMS Architect and Frontend Specialist",
+        alt: "Rayan Idrees — Senior Full-Stack Developer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rayan Idrees | Senior CMS Architect & Frontend Specialist",
+    title: "Rayan Idrees | Senior Full-Stack Developer",
     description:
-      "Bespoke CMS builds, headless Shopify storefronts, custom WordPress engines, and Next.js web applications.",
+      "Web apps, Windows software, Shopify stores and custom WordPress sites, designed and built end to end.",
     creator: "@kactusman",
-    images: ["/rayan-idrees-social-card-v2.png"],
+    images: ["/rayan-idrees-social-card-v3.png"],
   },
   robots: {
     index: true,
@@ -152,7 +155,7 @@ export default function RootLayout({ children }) {
         <link rel="apple-touch-icon" href="/icon.svg" />
         <meta
           property="og:image:secure_url"
-          content="https://rayan-idrees.vercel.app/rayan-idrees-social-card-v2.png"
+          content="https://rayan-idrees.vercel.app/rayan-idrees-social-card-v3.png"
         />
         {/* Google Tag Manager */}
         <script

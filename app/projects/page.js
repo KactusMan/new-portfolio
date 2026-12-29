@@ -54,8 +54,8 @@ export default function ProjectsPage() {
             </span>
           </div>
           <h1 className="text-5xl sm:text-7xl md:text-8xl font-black font-display uppercase tracking-tight text-vanilla">
-            SELECTED <span className="text-lime">WORKS</span> & <br />
-            <span className="text-candyBlue">CMS BUILDS</span>
+            PRODUCTS <span className="text-lime">& APPS</span> <br />
+            <span className="text-candyBlue">& CLIENT WORK</span>
           </h1>
           <p className="mt-4 max-w-2xl font-body text-base md:text-lg text-lavender/90 leading-relaxed">
             My own web and Windows products, plus enterprise WordPress platforms, custom Liquid Shopify theme systems, Next.js web applications, and high-impact web interactions.
@@ -75,10 +75,10 @@ export default function ProjectsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h2 className="text-3xl sm:text-5xl font-black font-display uppercase tracking-tight">
-              HAVE A CMS PROJECT IN MIND?
+              HAVE A PROJECT IN MIND?
             </h2>
             <p className="font-mono text-xs sm:text-sm font-bold text-onyx/80 mt-1">
-              From custom Shopify storefronts to high-performance WordPress systems.
+              Web apps, Windows software, Shopify stores and WordPress sites.
             </p>
           </div>
           <Link

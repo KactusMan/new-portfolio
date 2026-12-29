@@ -44,11 +44,11 @@ export default function HeroKinetic() {
           <div className="flex-1 max-w-3xl">
             <h1 className="text-5xl sm:text-7xl md:text-9xl font-display font-black uppercase tracking-tight leading-none text-vanilla">
               <span className="hero-line block">SENIOR</span>
-              <span className="hero-line block text-lime">CMS & FRONTEND</span>
-              <span className="hero-line block">ARCHITECT.</span>
+              <span className="hero-line block text-lime">FULL-STACK</span>
+              <span className="hero-line block">DEVELOPER.</span>
             </h1>
             <p className="hero-line mt-6 text-base md:text-lg text-lavender max-w-2xl font-body leading-relaxed">
-              I build high-performance web platforms: headless storefronts, custom WordPress engines, liquid Shopify systems, and Next.js applications.
+              I design and build whole products: web apps, Windows software, online stores and CMS websites. One person from first sketch to launch.
             </p>
             <div className="hero-line mt-7 flex flex-wrap gap-3 items-center">
               <a href="#products" className="button-pop inline-flex items-center gap-3 rounded-full border-2 border-onyx bg-lime px-5 py-3 font-mono text-xs font-bold text-onyx hover:bg-candyBlue transition-colors shadow-[4px_4px_0px_#000]">
@@ -93,9 +93,9 @@ export default function HeroKinetic() {
                 </div>
                 <div className="pt-2 border-t border-cosmic space-y-1.5 text-[11px]">
                   <div className="flex justify-between"><span className="text-lavender/70">alias:</span><span className="text-candyBlue font-bold">kactusman</span></div>
-                  <div className="flex justify-between"><span className="text-lavender/70">role:</span><span className="text-candyBlue">Senior CMS Developer</span></div>
+                  <div className="flex justify-between"><span className="text-lavender/70">role:</span><span className="text-candyBlue">Full-Stack Developer</span></div>
                   <div className="flex justify-between"><span className="text-lavender/70">xp:</span><span className="text-lime font-bold">4+ years</span></div>
-                  <div className="flex justify-between"><span className="text-lavender/70">stack:</span><span className="text-blush">WP • Shopify • Next.js • GSAP</span></div>
+                  <div className="flex justify-between"><span className="text-lavender/70">stack:</span><span className="text-blush">Next.js • Rust • WP • Shopify</span></div>
                   <div className="flex justify-between"><span className="text-lavender/70">fuel:</span><span className="text-vanilla">☕ coffee (infinite)</span></div>
                   <div className="flex justify-between"><span className="text-lavender/70">cat:</span><span className="text-blush">daisy 🐱 (supervising)</span></div>
                 </div>
@@ -109,8 +109,8 @@ export default function HeroKinetic() {
       {/* Marquee Banner - Full Width Green Outer Wrapper */}
       <div className="w-full bg-lime text-onyx py-3.5 border-t-2 border-b-2 border-onyx shadow-[0_4px_20px_rgba(198,255,52,0.3)]">
         <div className="marquee-track flex whitespace-nowrap font-display text-lg md:text-2xl font-black tracking-wider uppercase select-none">
-          <span className="mx-6">⚡ WORDPRESS REST API & ACF PRO • HEADLESS SHOPIFY & LIQUID • NEXT.JS APP ROUTER • GSAP MOTION PHYSICS • WEBFLOW CUSTOM CODE • </span>
-          <span className="mx-6">⚡ WORDPRESS REST API & ACF PRO • HEADLESS SHOPIFY & LIQUID • NEXT.JS APP ROUTER • GSAP MOTION PHYSICS • WEBFLOW CUSTOM CODE • </span>
+          <span className="mx-6">⚡ NEXT.JS WEB APPS • WINDOWS APPS IN RUST & TAURI • SHOPIFY & LIQUID • WORDPRESS & ACF PRO • GSAP MOTION • WEBFLOW CUSTOM CODE • </span>
+          <span className="mx-6">⚡ NEXT.JS WEB APPS • WINDOWS APPS IN RUST & TAURI • SHOPIFY & LIQUID • WORDPRESS & ACF PRO • GSAP MOTION • WEBFLOW CUSTOM CODE • </span>
         </div>
       </div>
     </section>

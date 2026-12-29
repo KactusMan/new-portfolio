@@ -1,18 +1,19 @@
-# Rayan Idrees (Kactusman) - Senior CMS Architect & Frontend Specialist
+# Rayan Idrees (Kactusman) - Senior Full-Stack Developer
 
-> Full-stack Frontend Developer and CMS Specialist with 4+ years of experience architecting high-performance web applications, headless commerce systems, enterprise WordPress platforms, custom Liquid Shopify themes, and Next.js applications.
+> Full-stack developer with 4+ years of experience building web apps, Windows software, Shopify stores and WordPress platforms.
 
 ## Quick Facts
 - Name: Rayan Idrees
 - Alias: kactusman
-- Title: Senior CMS Architect & Frontend Specialist
+- Title: Senior Full-Stack Developer
 - Experience: 4+ Years
-- Primary Stack: WordPress (ACF Pro, Custom PHP), Shopify (Liquid, Storefront API), React / Next.js (App Router), GSAP, Webflow, Framer, Tailwind CSS
+- Primary Stack: Next.js, React, TypeScript, Rust and Tauri (Windows apps), Supabase, MongoDB, WordPress (ACF Pro, custom PHP), Shopify (Liquid, Storefront API), GSAP, Webflow, Framer
 - Email: Rayanidrees4@gmail.com
 - Portfolio URL: https://rayan-idrees.vercel.app
 
 ## Products
-1. ImPsychOut (www.impsychout.com): Website and encrypted Windows practice app for clinical psychologist Laraib Fatima Ahmed. Next.js, Rust, Tauri, React.
+1. ImPsychOut website (www.impsychout.com): Website and custom CMS for clinical psychologist Laraib Fatima Ahmed. Next.js, React, GSAP, Framer Motion.
+   ImPsychOut practice app: her private Windows app with encrypted records. Rust, Tauri, React.
 2. Notchworthy (notchworthy.vercel.app): Employee performance platform for goals, attendance, reviews and pay decisions. Next.js, TypeScript, Supabase. Sign-in required.
 3. Explain My Screen (explain-my-screen-ten.vercel.app): Website audit app. Next.js, TypeScript, Playwright, axe-core.
 4. MatFlow (property-material-listing.vercel.app): Materials ordering for property renovation teams. React, Express, MongoDB. Sign-in required.

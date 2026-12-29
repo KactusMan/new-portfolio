@@ -87,7 +87,7 @@ export default function MobileNav() {
                     Rayan Idrees
                   </span>
                   <span className="font-mono text-[10px] text-lavender/70">
-                    Senior CMS Architect
+                    Senior Full-Stack Developer
                   </span>
                 </div>
                 <span className="bg-tealGreen/40 text-lightLime text-[10px] font-mono px-2.5 py-1 rounded-full border border-lightLime/20 flex items-center gap-1">

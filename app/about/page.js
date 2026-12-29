@@ -6,16 +6,16 @@ import Navbar from "@/components/Navbar";
 import { Terminal, Cpu, Coffee, CheckCircle2, ArrowUpRight, Sparkles, Code2 } from "lucide-react";
 
 export const metadata = {
-  title: "About Rayan Idrees | Senior CMS Architect & Frontend Specialist",
+  title: "About Rayan Idrees | Senior Full-Stack Developer",
   description:
-    "Meet Rayan Idrees (kactusman), a Senior CMS Architect with 4+ years of experience building custom WordPress, Shopify, and Next.js platforms.",
+    "Meet Rayan Idrees (kactusman), a Senior Full-Stack Developer with 4+ years of experience building web apps, Windows software, Shopify stores and WordPress sites.",
   alternates: {
     canonical: "/about",
   },
   openGraph: {
-    title: "About Rayan Idrees | Senior CMS Architect",
+    title: "About Rayan Idrees | Senior Full-Stack Developer",
     description:
-      "Senior CMS Architect & Full-Stack Frontend Specialist with 4+ years of experience engineering custom WordPress, Shopify, and Next.js platforms.",
+      "Senior Full-Stack Developer with 4+ years of experience building web apps, Windows software, Shopify stores and WordPress platforms.",
     url: "https://rayan-idrees.vercel.app/about",
   },
 };
@@ -30,7 +30,7 @@ const jsonLd = {
     "@type": "Person",
     "name": "Rayan Idrees",
     "image": "https://rayan-idrees.vercel.app/rayan-idrees-portrait.jpg",
-    "jobTitle": "Senior CMS Architect & Frontend Specialist",
+    "jobTitle": "Senior Full-Stack Developer",
     "knowsAbout": ["WordPress", "Shopify", "React", "Next.js", "PHP", "Liquid", "GSAP"]
   }
 };
@@ -60,15 +60,15 @@ export default function AboutPage() {
                 </span>
               </div>
               <h1 className="text-5xl sm:text-7xl font-black font-display uppercase tracking-tight text-vanilla">
-                ARCHITECTING <span className="text-lime">CMS ENGINES</span> WITH PURPOSE.
+                I BUILD <span className="text-lime">PRODUCTS</span> FROM SKETCH TO LAUNCH.
               </h1>
               
               <div className="mt-6 space-y-4 font-body text-base sm:text-lg text-lavender/90 leading-relaxed max-w-2xl">
                 <p>
-                  I&apos;m Rayan Idrees (known online as <strong className="text-candyBlue">kactusman</strong>). Over the past 4+ years, I have specialized in turning heavy content management systems into sleek, high-speed platforms.
+                  I&apos;m Rayan Idrees (known online as <strong className="text-candyBlue">kactusman</strong>). Over the past 4+ years I have gone from building client websites on WordPress and Shopify to designing and shipping complete products: web apps, Windows software and the brands around them.
                 </p>
                 <p className="text-sm sm:text-base text-lavender/80">
-                  Whether it&apos;s building a 56-dealership WordPress network with zero page-builder bloat or crafting a custom Liquid Shopify storefront with Next.js micro-cart physics, I build web engines that editors love using and clients love measuring.
+                  That covers a performance platform for HR teams, an encrypted practice app for a psychologist, two free Windows tools, and a WordPress network for a 56-dealership auto group with zero page-builder bloat.
                 </p>
               </div>
 
@@ -78,7 +78,7 @@ export default function AboutPage() {
                   <Sparkles className="w-3.5 h-3.5" /> 4+ Years Enterprise XP
                 </span>
                 <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-candyBlue/30 bg-candyBlue/10 text-candyBlue font-bold">
-                  <Code2 className="w-3.5 h-3.5" /> WP • Shopify • Next.js
+                  <Code2 className="w-3.5 h-3.5" /> Next.js • Rust • WP • Shopify
                 </span>
               </div>
             </div>
@@ -90,7 +90,7 @@ export default function AboutPage() {
                 <div className="relative aspect-square overflow-hidden rounded-xl border border-cosmic bg-onyx">
                   <Image
                     src="/rayan-idrees.png"
-                    alt="Rayan Idrees — Senior CMS Architect & Frontend Specialist"
+                    alt="Rayan Idrees — Senior Full-Stack Developer"
                     fill
                     sizes="(max-width: 768px) 100vw, 420px"
                     className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
@@ -122,8 +122,8 @@ export default function AboutPage() {
                 </div>
                 <div className="space-y-2 text-lavender/90 text-[11px]">
                   <div className="flex justify-between"><span className="text-lavender/60">Location:</span><span className="text-vanilla">Global / Remote</span></div>
-                  <div className="flex justify-between"><span className="text-lavender/60">Core Expertise:</span><span className="text-lime font-bold">CMS Architecture</span></div>
-                  <div className="flex justify-between"><span className="text-lavender/60">Secondary Stack:</span><span className="text-candyBlue">React / Next.js / GSAP</span></div>
+                  <div className="flex justify-between"><span className="text-lavender/60">Core Expertise:</span><span className="text-lime font-bold">Full-Stack Products</span></div>
+                  <div className="flex justify-between"><span className="text-lavender/60">Secondary Stack:</span><span className="text-candyBlue">Rust / Tauri / PHP</span></div>
                   <div className="flex justify-between"><span className="text-lavender/60">Favorite Tech:</span><span className="text-blush">WordPress ACF + Liquid</span></div>
                   <div className="flex justify-between"><span className="text-lavender/60">Superpower:</span><span className="text-lightLime">Zero-Bloat Custom PHP</span></div>
                   <div className="flex justify-between"><span className="text-lavender/60">Companion:</span><span className="text-blush">Daisy 🐱</span></div>

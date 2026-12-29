@@ -5,30 +5,48 @@ import { SiteCard } from "./WebsiteShowcase";
 const APPS = [
   {
     number: "01",
-    name: "ImPsychOut",
-    type: "Next.js · Rust · Tauri · React",
+    name: "ImPsychOut website",
+    type: "Next.js · React · GSAP · Framer Motion",
     detail:
-      "The website and the Windows practice app I made for clinical psychologist Laraib Fatima Ahmed. The site explains her therapy and takes consultation requests. The app runs her practice: clients, sessions, notes, online forms and backups, with records kept encrypted on her own computer. The app screen shows invented clients.",
-    tags: ["Website", "Windows app", "Next.js", "Rust", "Tauri", "Encrypted records"],
+      "Website for clinical psychologist Laraib Fatima Ahmed. It explains her therapy in plain, warm language and takes consultation requests by form and email. Hand-drawn details, two cats that chase your cursor, and a private admin area where she edits the words and photos herself.",
+    tags: ["Next.js", "React", "GSAP", "Framer Motion", "Resend", "Custom CMS"],
     url: "https://www.impsychout.com",
-    img: "/projects/impsychout-site.jpg",
-    alt: "ImPsychOut website homepage",
-    app: {
-      img: "/projects/impsychout-app.jpg",
-      alt: "Calendar in the ImPsychOut Windows app, with invented clients",
-    },
+    img: "/projects/impsychout-website.jpg",
+    alt: "Services section of the ImPsychOut website",
+    wide: true,
     year: "2026",
-    scope: "Website + Windows app",
+    scope: "Design + full-stack website",
+    colors: {
+      bg: "#3d1c2a",
+      accent: "#f4a9bb",
+      accentLight: "#f9cdd8",
+      glow: "rgba(244,169,187,0.35)",
+      chrome: "#3a1f2b",
+    },
+  },
+  {
+    number: "02",
+    name: "ImPsychOut practice app",
+    type: "Rust · Tauri · React · SQLCipher",
+    detail:
+      "The Windows app she runs her practice with: clients, sessions, notes, online forms and backups. Records stay on her computer in an encrypted database, and form answers are locked in the client's browser before they are sent. The people on this screen are invented.",
+    tags: ["Rust", "Tauri", "React", "TypeScript", "Encrypted records", "Google Calendar"],
+    windowTitle: "ImPsychOut for Windows",
+    img: "/projects/impsychout-windows.jpg",
+    alt: "Calendar in the ImPsychOut Windows app, with invented clients",
+    wide: true,
+    year: "2026",
+    scope: "Windows desktop app",
     colors: {
       bg: "#1c2b57",
       accent: "#9dbcf0",
       accentLight: "#c3d7f8",
       glow: "rgba(157,188,240,0.35)",
-      chrome: "#1f2e5a",
+      chrome: "#24376b",
     },
   },
   {
-    number: "02",
+    number: "03",
     name: "Notchworthy",
     type: "Next.js · TypeScript · Supabase",
     detail:
@@ -48,7 +66,7 @@ const APPS = [
     },
   },
   {
-    number: "03",
+    number: "04",
     name: "Explain My Screen",
     type: "Next.js · TypeScript · Playwright · axe-core",
     detail:
@@ -67,7 +85,7 @@ const APPS = [
     },
   },
   {
-    number: "04",
+    number: "05",
     name: "MatFlow",
     type: "React · Express · MongoDB",
     detail:
@@ -87,7 +105,7 @@ const APPS = [
     },
   },
   {
-    number: "05",
+    number: "06",
     name: "Headroom",
     type: "Rust · Tauri · Windows",
     detail:
@@ -107,7 +125,7 @@ const APPS = [
     },
   },
   {
-    number: "06",
+    number: "07",
     name: "Fingerpost",
     type: "Rust · Tauri · Windows",
     detail:
@@ -127,7 +145,7 @@ const APPS = [
     },
   },
   {
-    number: "07",
+    number: "08",
     name: "Pip & Puzzle",
     type: "HTML · CSS · Vanilla JavaScript",
     detail:
@@ -174,9 +192,9 @@ export default function AppShowcase() {
           {APPS.map((site, index) => (
             <div
               key={site.number}
-              className={index === 0 ? "md:col-span-2" : index % 2 === 0 ? "md:mt-12" : ""}
+              className={site.wide ? "md:col-span-2" : index % 2 === 1 ? "md:mt-12" : ""}
             >
-              <SiteCard site={site} index={index} wide={index === 0} priority={index === 0} />
+              <SiteCard site={site} index={index} wide={site.wide} priority={index === 0} />
             </div>
           ))}
         </div>

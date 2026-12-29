@@ -3,14 +3,14 @@ import Navbar from "@/components/Navbar";
 import { Mail, Clock, ShieldCheck, HelpCircle } from "lucide-react";
 
 export const metadata = {
-  title: "Contact Rayan Idrees | Hire Senior CMS Architect",
+  title: "Contact Rayan Idrees | Hire Senior Full-Stack Developer",
   description:
-    "Contact Rayan Idrees for custom WordPress development, Shopify storefront architecture, Next.js applications, or CMS consulting.",
+    "Contact Rayan Idrees for web apps, Windows software, Shopify stores or custom WordPress development.",
   alternates: {
     canonical: "/contact",
   },
   openGraph: {
-    title: "Contact Rayan Idrees | Senior CMS Architect",
+    title: "Contact Rayan Idrees | Senior Full-Stack Developer",
     description:
       "Direct channel for project inquiries, custom CMS builds, Shopify storefront architecture, and Next.js contracts.",
     url: "https://rayan-idrees.vercel.app/contact",
@@ -32,8 +32,8 @@ const jsonLd = {
 
 const FAQS = [
   {
-    q: "What types of CMS projects do you specialize in?",
-    a: "I specialize in enterprise custom WordPress builds (using ACF Pro and custom PHP without page builders), Shopify Liquid & Headless storefronts, Next.js applications, and Webflow/Framer implementations with custom JS."
+    q: "What kind of projects do you take on?",
+    a: "Web apps in Next.js, Windows desktop apps in Rust and Tauri, custom WordPress builds (using ACF Pro and custom PHP without page builders), Shopify Liquid & headless storefronts, and Webflow/Framer implementations with custom JS."
   },
   {
     q: "How fast can we kick off a project?",

@@ -1,7 +1,7 @@
 # Rayan Idrees (Kactusman) - Detailed AI Knowledge File
 
 ## Overview
-Rayan Idrees is a Senior CMS Architect and Frontend Specialist with over 4 years of experience building high-traffic production websites, headless ecommerce platforms, and bespoke web applications.
+Rayan Idrees is a Senior Full-Stack Developer with over 4 years of experience building web apps, Windows software, Shopify stores and WordPress platforms.
 
 ## Technical Work History
 - **Senior CMS Developer** at Turn Up Technologies (June 2025 - Present): Architecting multi-platform CMS solutions across WordPress, Shopify, Webflow, Framer, Wix, and Squarespace with custom PHP/Liquid APIs and JS runtime hooks.
@@ -28,7 +28,8 @@ Rayan Idrees is a Senior CMS Architect and Frontend Specialist with over 4 years
 - Tailwind CSS & custom design token systems
 
 ## Products
-- ImPsychOut (website and encrypted Windows practice app for a clinical psychologist): https://www.impsychout.com
+- ImPsychOut website (Next.js, GSAP, Framer Motion, custom CMS): https://www.impsychout.com
+- ImPsychOut practice app (private Windows app with encrypted records, Rust and Tauri)
 - Notchworthy (employee performance platform, sign-in required): https://notchworthy.vercel.app
 - Explain My Screen (website audit app): https://explain-my-screen-ten.vercel.app
 - MatFlow (materials ordering for renovation teams, sign-in required): https://property-material-listing.vercel.app

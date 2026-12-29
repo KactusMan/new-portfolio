@@ -2,13 +2,13 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowUpRight, Plus } from "lucide-react";
+import { ArrowUpRight, Lock, Minus, Plus, Square, X } from "lucide-react";
 import Image from "next/image";
 
 // Colors extracted directly from each site's visual identity
 const SITES = [
   {
-    number: "08",
+    number: "09",
     name: "Steele Auto Group",
     type: "WordPress · Headless PHP · ACF",
     detail:
@@ -28,7 +28,7 @@ const SITES = [
     },
   },
   {
-    number: "09",
+    number: "10",
     name: "Spazietto",
     type: "WordPress · Elementor · ACF · Figma",
     detail:
@@ -48,7 +48,7 @@ const SITES = [
     },
   },
   {
-    number: "10",
+    number: "11",
     name: "Digi Consulting Group",
     type: "Next.js · React · Three.js · Tailwind",
     detail:
@@ -68,7 +68,7 @@ const SITES = [
     },
   },
   {
-    number: "11",
+    number: "12",
     name: "Pulse Drink",
     type: "Framer",
     detail:
@@ -139,6 +139,22 @@ function BrowserChrome({ url, colors, hovered }) {
   );
 }
 
+function WindowChrome({ title, colors }) {
+  return (
+    <div
+      className="flex items-center justify-between py-2.5 pl-4 pr-3 shrink-0 font-mono text-[11px] text-white/80"
+      style={{ backgroundColor: colors.chrome }}
+    >
+      <span>{title}</span>
+      <span className="flex items-center gap-4 text-white/60" aria-hidden="true">
+        <Minus className="h-3.5 w-3.5" />
+        <Square className="h-3 w-3" />
+        <X className="h-3.5 w-3.5" />
+      </span>
+    </div>
+  );
+}
+
 export function SiteCard({ site, index, wide = false, priority = false }) {
   const [hovered, setHovered] = useState(false);
 
@@ -161,7 +177,11 @@ export function SiteCard({ site, index, wide = false, priority = false }) {
       }}
     >
       {/* Browser chrome header */}
-      <BrowserChrome url={site.url} colors={site.colors} hovered={hovered} />
+      {site.url ? (
+        <BrowserChrome url={site.url} colors={site.colors} hovered={hovered} />
+      ) : (
+        <WindowChrome title={site.windowTitle} colors={site.colors} />
+      )}
 
       {/* Screenshot — Crisp on mobile and desktop */}
       <div className={`relative overflow-hidden w-full bg-onyx ${wide ? "aspect-[4/3] md:aspect-[2/1]" : "h-56 sm:h-72 md:h-[280px]"}`}>
@@ -203,21 +223,6 @@ export function SiteCard({ site, index, wide = false, priority = false }) {
           }}
         />
 
-        {/* Companion app window, in front of the site */}
-        {site.app && (
-          <div className="absolute bottom-3 right-3 z-[25] w-[54%] overflow-hidden rounded-md border border-onyx/20 shadow-[0_18px_50px_rgba(0,0,0,0.45)] md:bottom-8 md:right-6 md:w-[46%] md:rounded-xl">
-            <Image
-              src={site.app.img}
-              alt={site.app.alt}
-              width={1280}
-              height={800}
-              sizes="(max-width: 768px) 54vw, 560px"
-              className="block h-auto w-full"
-              priority={priority}
-            />
-          </div>
-        )}
-
         {/* Number badge — top right */}
         <div className="absolute right-3 top-3 z-30">
           <motion.span
@@ -235,21 +240,28 @@ export function SiteCard({ site, index, wide = false, priority = false }) {
 
         {/* Direct live site link badge */}
         <div className="absolute bottom-4 left-4 z-30 flex items-center gap-1.5 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest bg-onyx/80 border border-carbon px-2.5 py-1 rounded backdrop-blur-sm">
-          <a
-            href={site.url}
-            target="_blank"
-            rel="noreferrer"
-            onClick={(e) => e.stopPropagation()}
-            className="flex items-center gap-1.5 font-bold"
-            style={{ color: site.colors.accent }}
-          >
-            <span
-              className="h-1.5 w-1.5 rounded-full animate-pulse"
-              style={{ backgroundColor: site.colors.accent }}
-            />
-            View live site
-            <ArrowUpRight className="h-3 w-3" />
-          </a>
+          {site.url ? (
+            <a
+              href={site.url}
+              target="_blank"
+              rel="noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="flex items-center gap-1.5 font-bold"
+              style={{ color: site.colors.accent }}
+            >
+              <span
+                className="h-1.5 w-1.5 rounded-full animate-pulse"
+                style={{ backgroundColor: site.colors.accent }}
+              />
+              View live site
+              <ArrowUpRight className="h-3 w-3" />
+            </a>
+          ) : (
+            <span className="flex items-center gap-1.5 font-bold" style={{ color: site.colors.accent }}>
+              <Lock className="h-3 w-3" />
+              Private Windows app
+            </span>
+          )}
         </div>
       </div>
 
@@ -273,15 +285,17 @@ export function SiteCard({ site, index, wide = false, priority = false }) {
           >
             {site.name}
           </motion.h3>
-          <a
-            href={site.url}
-            target="_blank"
-            rel="noreferrer"
-            onClick={(e) => e.stopPropagation()}
-            className="mt-1 shrink-0 p-1 rounded hover:bg-white/10 transition-colors"
-          >
-            <ArrowUpRight className="h-5 w-5 text-white/60 hover:text-lime" />
-          </a>
+          {site.url && (
+            <a
+              href={site.url}
+              target="_blank"
+              rel="noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="mt-1 shrink-0 p-1 rounded hover:bg-white/10 transition-colors"
+            >
+              <ArrowUpRight className="h-5 w-5 text-white/60 hover:text-lime" />
+            </a>
+          )}
         </div>
 
         {/* Description */}
@@ -316,15 +330,19 @@ export function SiteCard({ site, index, wide = false, priority = false }) {
           <span className="font-mono text-[10px] uppercase tracking-widest text-white/50">
             {site.scope} · {site.year}
           </span>
-          <a
-            href={site.url}
-            target="_blank"
-            rel="noreferrer"
-            onClick={(e) => e.stopPropagation()}
-            className="font-mono text-[10px] uppercase tracking-wider text-white/70 hover:text-lime transition-colors"
-          >
-            {site.url.replace("https://", "")} ↗
-          </a>
+          {site.url ? (
+            <a
+              href={site.url}
+              target="_blank"
+              rel="noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="font-mono text-[10px] uppercase tracking-wider text-white/70 hover:text-lime transition-colors"
+            >
+              {site.url.replace("https://", "")} ↗
+            </a>
+          ) : (
+            <span className="font-mono text-[10px] uppercase tracking-wider text-white/70">Built for one practice</span>
+          )}
         </motion.div>
       </div>
     </motion.article>

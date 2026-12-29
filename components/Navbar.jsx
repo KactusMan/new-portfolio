@@ -34,7 +34,7 @@ export default function Navbar() {
               Rayan Idrees <span className="ml-1 text-candyBlue">a.k.a. kactusman</span>
             </span>
             <span className="text-[10px] font-mono text-lavender/80 hidden sm:inline">
-              Senior CMS Architect & Frontend Specialist
+              Senior Full-Stack Developer
             </span>
           </Link>
         </div>

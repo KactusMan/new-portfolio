@@ -2,6 +2,8 @@
 import { motion } from "framer-motion";
 
 const SKILLS = [
+  { name: "Rust & Tauri", level: "3 Windows apps", color: "bg-lime text-onyx" },
+  { name: "TypeScript, Supabase & MongoDB", level: "Shipped", color: "bg-candyBlue text-onyx" },
   { name: "WordPress & ACF", level: "Expert", color: "bg-lavender text-onyx" },
   { name: "Shopify & Liquid", level: "Expert", color: "bg-lightLime text-onyx" },
   { name: "PHP & Backend Logic", level: "Expert", color: "bg-blush text-onyx" },
