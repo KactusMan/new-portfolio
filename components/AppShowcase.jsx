@@ -5,6 +5,30 @@ import { SiteCard } from "./WebsiteShowcase";
 const APPS = [
   {
     number: "01",
+    name: "ImPsychOut",
+    type: "Next.js · Rust · Tauri · React",
+    detail:
+      "The website and the Windows practice app I made for clinical psychologist Laraib Fatima Ahmed. The site explains her therapy and takes consultation requests. The app runs her practice: clients, sessions, notes, online forms and backups, with records kept encrypted on her own computer. The app screen shows invented clients.",
+    tags: ["Website", "Windows app", "Next.js", "Rust", "Tauri", "Encrypted records"],
+    url: "https://www.impsychout.com",
+    img: "/projects/impsychout-site.jpg",
+    alt: "ImPsychOut website homepage",
+    app: {
+      img: "/projects/impsychout-app.jpg",
+      alt: "Calendar in the ImPsychOut Windows app, with invented clients",
+    },
+    year: "2026",
+    scope: "Website + Windows app",
+    colors: {
+      bg: "#1c2b57",
+      accent: "#9dbcf0",
+      accentLight: "#c3d7f8",
+      glow: "rgba(157,188,240,0.35)",
+      chrome: "#1f2e5a",
+    },
+  },
+  {
+    number: "02",
     name: "Notchworthy",
     type: "Next.js · TypeScript · Supabase",
     detail:
@@ -24,7 +48,7 @@ const APPS = [
     },
   },
   {
-    number: "02",
+    number: "03",
     name: "Explain My Screen",
     type: "Next.js · TypeScript · Playwright · axe-core",
     detail:
@@ -43,7 +67,27 @@ const APPS = [
     },
   },
   {
-    number: "03",
+    number: "04",
+    name: "MatFlow",
+    type: "React · Express · MongoDB",
+    detail:
+      "Materials ordering for property renovation teams. Vendors request materials, the office approves, and a buying assistant turns WhatsApp lists into an Amazon cart. The live link opens the sign-in page, and the screen shows made-up data.",
+    tags: ["React", "Express", "MongoDB", "AI assistant"],
+    url: "https://property-material-listing.vercel.app",
+    img: "/projects/matflow.jpg",
+    alt: "MatFlow office overview with made-up data",
+    year: "2026",
+    scope: "Full-stack web app",
+    colors: {
+      bg: "#2a1408",
+      accent: "#e8743b",
+      accentLight: "#f3a47e",
+      glow: "rgba(232,116,59,0.3)",
+      chrome: "#2b1a10",
+    },
+  },
+  {
+    number: "05",
     name: "Headroom",
     type: "Rust · Tauri · Windows",
     detail:
@@ -63,7 +107,7 @@ const APPS = [
     },
   },
   {
-    number: "04",
+    number: "06",
     name: "Fingerpost",
     type: "Rust · Tauri · Windows",
     detail:
@@ -83,7 +127,7 @@ const APPS = [
     },
   },
   {
-    number: "05",
+    number: "07",
     name: "Pip & Puzzle",
     type: "HTML · CSS · Vanilla JavaScript",
     detail:

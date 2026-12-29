@@ -8,7 +8,7 @@ import { FolderGit2, ArrowUpRight } from "lucide-react";
 export const metadata = {
   title: "Featured Projects & Client Case Studies",
   description:
-    "Products by Rayan Idrees, including Notchworthy, Explain My Screen, Headroom and Fingerpost, plus WordPress, Shopify and Next.js client work.",
+    "Products by Rayan Idrees, including ImPsychOut, Notchworthy, Explain My Screen and Headroom, plus WordPress, Shopify and Next.js client work.",
   alternates: {
     canonical: "/projects",
   },

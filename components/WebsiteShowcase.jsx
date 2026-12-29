@@ -8,7 +8,7 @@ import Image from "next/image";
 // Colors extracted directly from each site's visual identity
 const SITES = [
   {
-    number: "06",
+    number: "08",
     name: "Steele Auto Group",
     type: "WordPress · Headless PHP · ACF",
     detail:
@@ -28,7 +28,7 @@ const SITES = [
     },
   },
   {
-    number: "07",
+    number: "09",
     name: "Spazietto",
     type: "WordPress · Elementor · ACF · Figma",
     detail:
@@ -48,7 +48,7 @@ const SITES = [
     },
   },
   {
-    number: "08",
+    number: "10",
     name: "Digi Consulting Group",
     type: "Next.js · React · Three.js · Tailwind",
     detail:
@@ -68,7 +68,7 @@ const SITES = [
     },
   },
   {
-    number: "09",
+    number: "11",
     name: "Pulse Drink",
     type: "Framer",
     detail:
@@ -164,7 +164,7 @@ export function SiteCard({ site, index, wide = false, priority = false }) {
       <BrowserChrome url={site.url} colors={site.colors} hovered={hovered} />
 
       {/* Screenshot — Crisp on mobile and desktop */}
-      <div className={`relative overflow-hidden h-56 sm:h-72 w-full bg-onyx ${wide ? "md:h-[460px]" : "md:h-[280px]"}`}>
+      <div className={`relative overflow-hidden w-full bg-onyx ${wide ? "aspect-[4/3] md:aspect-[2/1]" : "h-56 sm:h-72 md:h-[280px]"}`}>
         {/* Site-colored ambient behind the image */}
         <motion.div
           className="absolute inset-0 z-0"
@@ -190,7 +190,7 @@ export function SiteCard({ site, index, wide = false, priority = false }) {
             alt={site.alt ?? `${site.name} homepage`}
             fill
             sizes={wide ? "(max-width: 1280px) 100vw, 1216px" : "(max-width: 768px) 100vw, 50vw"}
-            className="object-cover object-top"
+            className={`object-cover ${wide ? "object-left-top" : "object-top"}`}
             priority={priority}
           />
         </motion.div>
@@ -202,6 +202,21 @@ export function SiteCard({ site, index, wide = false, priority = false }) {
             background: "linear-gradient(to top, #0d0d0d 0%, transparent 100%)",
           }}
         />
+
+        {/* Companion app window, in front of the site */}
+        {site.app && (
+          <div className="absolute bottom-3 right-3 z-[25] w-[54%] overflow-hidden rounded-md border border-onyx/20 shadow-[0_18px_50px_rgba(0,0,0,0.45)] md:bottom-8 md:right-6 md:w-[46%] md:rounded-xl">
+            <Image
+              src={site.app.img}
+              alt={site.app.alt}
+              width={1280}
+              height={800}
+              sizes="(max-width: 768px) 54vw, 560px"
+              className="block h-auto w-full"
+              priority={priority}
+            />
+          </div>
+        )}
 
         {/* Number badge — top right */}
         <div className="absolute right-3 top-3 z-30">
