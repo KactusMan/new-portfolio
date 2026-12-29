@@ -11,13 +11,18 @@
 - Email: Rayanidrees4@gmail.com
 - Portfolio URL: https://rayan-idrees.vercel.app
 
-## Key Projects & Case Studies
+## Products
+1. Notchworthy (notchworthy.vercel.app): Employee performance platform for goals, attendance, reviews and pay decisions. Next.js, TypeScript, Supabase. Sign-in required.
+2. Explain My Screen (explain-my-screen-ten.vercel.app): Website audit app. Next.js, TypeScript, Playwright, axe-core.
+3. Headroom (headroom-gilt.vercel.app): Free Windows drive cleaner that explains what is filling the drive. Rust, Tauri.
+4. Fingerpost (fingerpost-psi.vercel.app): Free file explorer for Windows that shows what is inside folders and how big they are. Rust, Tauri.
+5. Pip & Puzzle (pip-puzzle-delta.vercel.app): Concept store for personalised puzzles in vanilla JavaScript.
+
+## Client Websites
 1. Steele Auto Group (steeleauto.com): Enterprise automotive network (56 dealerships). Custom PHP, ACF flexible content modules, high-speed custom architecture.
 2. Spazietto (spazietto.com): Luxury Italian-inspired cabinetry brand. Custom PHP plugins, ACF integration, bespoke layout system.
 3. Digi Consulting Group (digiconsultinggroup.com): Digital transformation firm. Built with Next.js App Router, Three.js 3D canvas, and Tailwind.
 4. Pulse Drink (pulsedrink.com): High-energy beverage brand showcase built on Framer with custom motion physics.
-5. Explain My Screen (explain-my-screen-ten.vercel.app): Website audit app. Next.js, TypeScript, Playwright, axe-core.
-6. Pip & Puzzle (pip-puzzle-delta.vercel.app): Concept store for personalised puzzles in vanilla JavaScript.
 
 ## Core Capabilities
 - CMS Platform Customization: WordPress, Shopify, Webflow, Framer, Wix, Squarespace

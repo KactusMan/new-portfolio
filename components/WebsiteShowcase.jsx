@@ -8,7 +8,7 @@ import Image from "next/image";
 // Colors extracted directly from each site's visual identity
 const SITES = [
   {
-    number: "01",
+    number: "06",
     name: "Steele Auto Group",
     type: "WordPress · Headless PHP · ACF",
     detail:
@@ -28,7 +28,7 @@ const SITES = [
     },
   },
   {
-    number: "02",
+    number: "07",
     name: "Spazietto",
     type: "WordPress · Elementor · ACF · Figma",
     detail:
@@ -48,7 +48,7 @@ const SITES = [
     },
   },
   {
-    number: "03",
+    number: "08",
     name: "Digi Consulting Group",
     type: "Next.js · React · Three.js · Tailwind",
     detail:
@@ -68,7 +68,7 @@ const SITES = [
     },
   },
   {
-    number: "04",
+    number: "09",
     name: "Pulse Drink",
     type: "Framer",
     detail:
@@ -139,7 +139,7 @@ function BrowserChrome({ url, colors, hovered }) {
   );
 }
 
-export function SiteCard({ site, index }) {
+export function SiteCard({ site, index, wide = false, priority = false }) {
   const [hovered, setHovered] = useState(false);
 
   return (
@@ -164,7 +164,7 @@ export function SiteCard({ site, index }) {
       <BrowserChrome url={site.url} colors={site.colors} hovered={hovered} />
 
       {/* Screenshot — Crisp on mobile and desktop */}
-      <div className="relative overflow-hidden h-56 sm:h-72 md:h-[280px] w-full bg-onyx">
+      <div className={`relative overflow-hidden h-56 sm:h-72 w-full bg-onyx ${wide ? "md:h-[460px]" : "md:h-[280px]"}`}>
         {/* Site-colored ambient behind the image */}
         <motion.div
           className="absolute inset-0 z-0"
@@ -187,11 +187,11 @@ export function SiteCard({ site, index }) {
         >
           <Image
             src={site.img}
-            alt={`${site.name} homepage`}
+            alt={site.alt ?? `${site.name} homepage`}
             fill
-            sizes="(max-width: 768px) 100vw, 50vw"
+            sizes={wide ? "(max-width: 1280px) 100vw, 1216px" : "(max-width: 768px) 100vw, 50vw"}
             className="object-cover object-top"
-            priority={index < 2}
+            priority={priority}
           />
         </motion.div>
 

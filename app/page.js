@@ -10,8 +10,8 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-onyx text-vanilla selection:bg-lime selection:text-onyx relative overflow-x-hidden">
       <HeroKinetic />
-      <WebsiteShowcase />
       <AppShowcase />
+      <WebsiteShowcase />
       <ProjectShowcase />
       <SkillsDoodles />
       <ExperienceSection />

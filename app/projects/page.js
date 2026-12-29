@@ -8,7 +8,7 @@ import { FolderGit2, ArrowUpRight } from "lucide-react";
 export const metadata = {
   title: "Featured Projects & Client Case Studies",
   description:
-    "Explore Rayan Idrees’s WordPress, Shopify, Next.js, and GSAP work, including enterprise CMS architectures and polished storefronts.",
+    "Products by Rayan Idrees, including Notchworthy, Explain My Screen, Headroom and Fingerpost, plus WordPress, Shopify and Next.js client work.",
   alternates: {
     canonical: "/projects",
   },
@@ -58,14 +58,14 @@ export default function ProjectsPage() {
             <span className="text-candyBlue">CMS BUILDS</span>
           </h1>
           <p className="mt-4 max-w-2xl font-body text-base md:text-lg text-lavender/90 leading-relaxed">
-            A comprehensive catalog of enterprise WordPress platforms, custom Liquid Shopify theme systems, Next.js web applications, and high-impact web interactions.
+            My own web and Windows products, plus enterprise WordPress platforms, custom Liquid Shopify theme systems, Next.js web applications, and high-impact web interactions.
           </p>
         </div>
       </section>
 
-      {/* Live Client Sites Showcase */}
-      <WebsiteShowcase />
+      {/* Products first, then live client sites */}
       <AppShowcase />
+      <WebsiteShowcase />
 
       {/* Bespoke CMS Engineering Deep Dive */}
       <ProjectShowcase />

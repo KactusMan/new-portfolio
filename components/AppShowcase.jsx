@@ -4,7 +4,27 @@ import { SiteCard } from "./WebsiteShowcase";
 
 const APPS = [
   {
-    number: "05",
+    number: "01",
+    name: "Notchworthy",
+    type: "Next.js · TypeScript · Supabase",
+    detail:
+      "Employee performance platform for goals, attendance, reviews and pay decisions, with separate views for employees, managers and HR. The live link opens the sign-in page, so ask me for a walkthrough.",
+    tags: ["Next.js", "TypeScript", "Supabase", "Role-based access"],
+    url: "https://notchworthy.vercel.app",
+    img: "/projects/notchworthy.jpg",
+    alt: "Notchworthy dashboard with sample employee data",
+    year: "2026",
+    scope: "Full-stack HR platform",
+    colors: {
+      bg: "#141c3f",
+      accent: "#7f95ff",
+      accentLight: "#aebcff",
+      glow: "rgba(127,149,255,0.3)",
+      chrome: "#1a2450",
+    },
+  },
+  {
+    number: "02",
     name: "Explain My Screen",
     type: "Next.js · TypeScript · Playwright · axe-core",
     detail:
@@ -23,7 +43,47 @@ const APPS = [
     },
   },
   {
-    number: "06",
+    number: "03",
+    name: "Headroom",
+    type: "Rust · Tauri · Windows",
+    detail:
+      "Free Windows drive cleaner. It explains what is filling the drive in plain words, shows when you last used it, and removes only what you approve. Try it in the browser or download it.",
+    tags: ["Rust", "Tauri", "Windows", "Free download"],
+    url: "https://headroom-gilt.vercel.app",
+    img: "/projects/headroom.jpg",
+    alt: "Headroom overview page on sample data",
+    year: "2026",
+    scope: "Windows desktop app",
+    colors: {
+      bg: "#2b2200",
+      accent: "#ffc800",
+      accentLight: "#ffdb57",
+      glow: "rgba(255,200,0,0.28)",
+      chrome: "#2a2408",
+    },
+  },
+  {
+    number: "04",
+    name: "Fingerpost",
+    type: "Rust · Tauri · Windows",
+    detail:
+      "Free file explorer for Windows. See what is inside a folder and how big it is before you open it, find files as you type, and undo your changes. Try it in the browser or download it.",
+    tags: ["Rust", "Tauri", "Windows", "Free download"],
+    url: "https://fingerpost-psi.vercel.app",
+    img: "/projects/fingerpost.jpg",
+    alt: "Fingerpost homepage showing folders with their contents peeking out",
+    year: "2026",
+    scope: "Windows desktop app",
+    colors: {
+      bg: "#0c2620",
+      accent: "#2bb58b",
+      accentLight: "#6fd9b9",
+      glow: "rgba(43,181,139,0.3)",
+      chrome: "#12302a",
+    },
+  },
+  {
+    number: "05",
     name: "Pip & Puzzle",
     type: "HTML · CSS · Vanilla JavaScript",
     detail:
@@ -62,14 +122,17 @@ export default function AppShowcase() {
             </h2>
           </div>
           <p className="max-w-md font-body text-sm leading-relaxed text-onyx/70 md:justify-self-end md:text-base">
-            Working apps and concepts you can try right now. Open one and put it through its paces.
+            Web apps, Windows tools and a concept store. Open one and put it through its paces.
           </p>
         </div>
 
         <div className="grid gap-8 md:grid-cols-2">
           {APPS.map((site, index) => (
-            <div key={site.number} className={index % 2 === 1 ? "md:mt-12" : ""}>
-              <SiteCard site={site} index={index} />
+            <div
+              key={site.number}
+              className={index === 0 ? "md:col-span-2" : index % 2 === 0 ? "md:mt-12" : ""}
+            >
+              <SiteCard site={site} index={index} wide={index === 0} priority={index === 0} />
             </div>
           ))}
         </div>

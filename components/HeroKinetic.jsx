@@ -51,8 +51,8 @@ export default function HeroKinetic() {
               I build high-performance web platforms: headless storefronts, custom WordPress engines, liquid Shopify systems, and Next.js applications.
             </p>
             <div className="hero-line mt-7 flex flex-wrap gap-3 items-center">
-              <a href="#websites" className="button-pop inline-flex items-center gap-3 rounded-full border-2 border-onyx bg-lime px-5 py-3 font-mono text-xs font-bold text-onyx hover:bg-candyBlue transition-colors shadow-[4px_4px_0px_#000]">
-                SEE SITE ARCHIVE <ArrowDownRight className="h-4 w-4" />
+              <a href="#products" className="button-pop inline-flex items-center gap-3 rounded-full border-2 border-onyx bg-lime px-5 py-3 font-mono text-xs font-bold text-onyx hover:bg-candyBlue transition-colors shadow-[4px_4px_0px_#000]">
+                SEE MY PRODUCTS <ArrowDownRight className="h-4 w-4" />
               </a>
               <Link href="/contact" className="inline-flex items-center gap-2 rounded-full border-2 border-lavender/30 bg-carbon px-5 py-3 font-mono text-xs font-bold text-vanilla hover:border-lime transition-colors">
                 GET IN TOUCH
